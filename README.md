@@ -1,8 +1,14 @@
 # 📊 Excel Data Intelligence Project
 
-> **A comprehensive Excel-based data analytics project showcasing advanced spreadsheet techniques, business intelligence, and data storytelling.**
+> **A comprehensive Excel-based data analytics project showcasing advanced spreadsheet techniques, business intelligence, and data storytelling — built entirely in Microsoft Excel without any external BI tools.**
 
 ---
+
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)
+![Type](https://img.shields.io/badge/Type-Data_Intelligence-blue?style=for-the-badge)
+![Sheets](https://img.shields.io/badge/Analysis_Tabs-10%2B-orange?style=for-the-badge)
+
 
 ![DATA INTELLIGENCE DASHBOARD](./Screenshots/Dashboard.png)
 
