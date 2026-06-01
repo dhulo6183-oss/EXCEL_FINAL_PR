@@ -275,6 +275,18 @@ The final dashboard integrates all analysis into a single, interactive view:
 > Built entirely without any BI tools — 100% native Excel.
 
 ---
+## 🚀 Getting Started
+
+1. **Clone or download** this repository
+2. Open **`PR. Final Project.xlsx`** in Microsoft Excel (2019 or later / Microsoft 365 recommended)
+3. Enable **macros** if prompted
+4. Navigate through the sheet tabs to explore each analysis section
+5. Use the **slicers** on the Dashboard sheet to interact with the charts
+
+> ⚠️ Some features (`FILTER()`, dynamic arrays) require **Excel 365** or **Excel 2021+**. Older versions may show `#NAME?` errors for these functions.
+
+---
+
 
 ## 🧰 Excel Skills Demonstrated
 
@@ -294,29 +306,13 @@ The final dashboard integrates all analysis into a single, interactive view:
 
 ---
 
-## 🚀 Getting Started
-
-1. **Clone or download** this repository
-2. Open **`PR. Final Project.xlsx`** in Microsoft Excel (2019 or later / Microsoft 365 recommended)
-3. Enable **macros** if prompted
-4. Navigate through the sheet tabs to explore each analysis section
-5. Use the **slicers** on the Dashboard sheet to interact with the charts
-
-> ⚠️ Some features (`FILTER()`, dynamic arrays) require **Excel 365** or **Excel 2021+**. Older versions may show `#NAME?` errors for these functions.
 
 ---
-
 ## 👤 Author
 
-**Devan Patel**
+**Dhruv Prajapati**
 *Data Analytics | Microsoft Excel | Business Intelligence*
 
----
 
-## 📄 License
-
-This project is created for educational and portfolio purposes.
-
----
 
 > *"Data is the new oil — this project is the refinery."*
