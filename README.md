@@ -9,9 +9,6 @@
 ![Type](https://img.shields.io/badge/Type-Data_Intelligence-blue?style=for-the-badge)
 ![Sheets](https://img.shields.io/badge/Analysis_Tabs-10%2B-orange?style=for-the-badge)
 
-
-![DATA INTELLIGENCE DASHBOARD](./Screenshots/Dashboard.png)
-
 ---
 
 ## 📁 Project Structure
