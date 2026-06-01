@@ -21,7 +21,6 @@ Excel_Final_Pr/
     ├── 1_Date_Time.png
     ├── 2_Filter.png
     ├── 3_ConditionalFormating.png
-    ├── 4_WhatIF.png
     ├── 5_Regression.png
     ├── 6_Storytelling.png
     ├── 7_HighValueCustomer.png
@@ -97,7 +96,6 @@ This allows managers to scan hundreds of rows and instantly identify outliers wi
 
 ### 4️⃣ What-If Analysis — Goal Seek & Scenario Manager
 
-![What-If Analysis](./Screenshots/4.WhatIF.png)
 
 Two powerful planning tools were implemented side-by-side:
 
